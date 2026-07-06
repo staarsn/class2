@@ -1,0 +1,18 @@
+h4{
+    color: rgb(71, 7, 7);
+}
+.oct{
+    color: rgb(190, 83, 83);
+}
+#hope{
+    color: red;
+}
+.srk{
+    height: 51px;
+    width: 55px;
+    background: rgb(255, 222, 59);
+}
+*{
+    margin: 0;
+    padding: 0;
+}
